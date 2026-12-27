@@ -460,4 +460,4 @@ requests from any other origin are rejected in production.
 
 ## 📄 License
 
-MIT License - See LICENSE file for details
+MIT License
